@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}AI Answer Evaluation System{% endblock %}</title>
+    <link rel="stylesheet" href="/static/dark-style.css">
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-brand">AI Answer Evaluation</a>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/rubrics">Rubrics</a></li>
+                <li><a href="/upload">Upload</a></li>
+                <li><a href="/results">Results</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <main class="container">
+        {% block content %}{% endblock %}
+    </main>
+    
+    <footer class="footer">
+        <p>&copy; 2026 AI Answer Evaluation System - Academic Project</p>
+    </footer>
+    
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

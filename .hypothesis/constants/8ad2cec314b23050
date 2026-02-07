@@ -1,0 +1,4 @@
+# file: V:\Extra Project\Project\app\services\answer_segmentation_service.py
+# hypothesis_version: 6.151.5
+
+[0.0, 0.05, 0.3, 0.5, 0.6, 0.7, 0.8, 0.85, 0.9, 0.95, 1.0, 100, '(?:^|\\n)\\s*(\\d+):\\s+', '(?:^|\\n)\\s*(\\d+)\\s+']

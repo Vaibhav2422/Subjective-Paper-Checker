@@ -1,0 +1,4 @@
+# file: V:\Extra Project\Project\app\core\config.py
+# hypothesis_version: 6.151.5
+
+[0.6, 0.8, 1024, '.env', '/api/v1', '1.0.0', 'Database URL', 'Upload directory', 'all-MiniLM-L6-v2', 'application/pdf', 'image/jpeg', 'image/png', 'uploads']

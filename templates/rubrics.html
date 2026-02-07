@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+
+{% block title %}Rubric Management - AI Answer Evaluation System{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1>Rubric Management</h1>
+    <button class="btn btn-primary" onclick="showCreateRubricForm()">+ Create New Rubric</button>
+</div>
+
+<div id="create-rubric-form" class="form-container" style="display: none;">
+    <h2>Create New Rubric</h2>
+    <form id="rubricForm">
+        <div class="form-group">
+            <label for="rubric-name">Rubric Name:</label>
+            <input type="text" id="rubric-name" name="name" required>
+        </div>
+        
+        <div id="questions-container">
+            <h3>Questions</h3>
+            <div class="question-item" data-question-index="0">
+                <div class="form-group">
+                    <label>Question Number:</label>
+                    <input type="number" name="question_number_0" value="1" required>
+                </div>
+                <div class="form-group">
+                    <label>Question Text:</label>
+                    <textarea name="question_text_0" rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Maximum Marks:</label>
+                    <input type="number" name="max_marks_0" required>
+                </div>
+                <div class="form-group">
+                    <label>Model Answer:</label>
+                    <textarea name="model_answer_0" rows="4"></textarea>
+                </div>
+                
+                <div class="key-points-container">
+                    <h4>Key Points</h4>
+                    <div class="key-point-item" data-keypoint-index="0">
+                        <div class="form-group">
+                            <label>Key Point Description:</label>
+                            <textarea name="keypoint_desc_0_0" rows="2" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Marks:</label>
+                            <input type="number" name="keypoint_marks_0_0" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Keywords (comma-separated):</label>
+                            <input type="text" name="keypoint_keywords_0_0">
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-secondary" onclick="addKeyPoint(0)">+ Add Key Point</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="form-actions">
+            <button type="button" class="btn btn-secondary" onclick="addQuestion()">+ Add Question</button>
+            <button type="submit" class="btn btn-primary">Create Rubric</button>
+            <button type="button" class="btn btn-secondary" onclick="hideCreateRubricForm()">Cancel</button>
+        </div>
+    </form>
+</div>
+
+<div id="rubrics-list" class="rubrics-container">
+    <h2>Existing Rubrics</h2>
+    <div id="rubrics-grid" class="rubrics-grid">
+        <p class="loading">Loading rubrics...</p>
+    </div>
+</div>
+
+<div id="message-container"></div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="/static/rubrics.js"></script>
+{% endblock %}

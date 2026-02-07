@@ -1,0 +1,4 @@
+# file: V:\Extra Project\Project\app\services\explanation_service.py
+# hypothesis_version: 6.151.5
+
+[0.0, 0.5, 0.6, 100, 200, '...', 'Marks Breakdown:', 'Missing Key Points:', '[.!?]+', '\\b\\w+\\b', 'about', 'after', 'all', 'and', 'are', 'been', 'before', 'boy', 'but', 'can', 'could', 'day', 'description', 'did', 'for', 'from', 'get', 'has', 'have', 'her', 'him', 'his', 'how', 'its', 'let', 'man', 'marks_awarded', 'marks_breakdown', 'matched_concepts', 'matched_text', 'max_marks', 'missing_concepts', 'new', 'not', 'now', 'old', 'one', 'other', 'our', 'out', 'put', 'say', 'see', 'she', 'should', 'similarity_score', 'similarity_scores', 'that', 'the', 'their', 'they', 'this', 'too', 'two', 'use', 'was', 'way', 'what', 'when', 'where', 'which', 'who', 'will', 'with', 'would', 'you', '~ Partially matched', '✓ Fully matched', '✗ Not matched']

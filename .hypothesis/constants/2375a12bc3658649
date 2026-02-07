@@ -1,0 +1,4 @@
+# file: V:\Extra Project\Project\app\main.py
+# hypothesis_version: 6.151.5
+
+['*', '/', '/health', '/results', '/rubrics', '/static', '/upload', 'healthy', 'index.html', 'request', 'results.html', 'rubrics.html', 'static', 'status', 'templates', 'upload.html', 'version']

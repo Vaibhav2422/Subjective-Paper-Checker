@@ -1,0 +1,4 @@
+# file: V:\Extra Project\Project\AI-Subjective-Evaluation-System\backend\modules\HandwrittenOCR.py
+# hypothesis_version: 6.151.5
+
+['0', '1', '5', '[\\r\\n]+', '\\bI\\b', '\\bO\\b', '\\bS\\b', '\\s+', '__main__', 'conf', 'data', 'height', 'image_path', 'left', 'nt', 'ocr_output', 'ocr_text', 'question_number', 'raw_data', 'source_file', 'student_id', 'text', 'timestamp', 'top', 'unknown', 'utf-8', 'w', 'width']

@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "question_number": "final_test",
+    "max_marks": 10,
+    "question_type": "Theory",
+    "model_answer": "Final test model answer",
+    "key_points": [
+      {
+        "point": "Final test point",
+        "marks": 5.0
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "question_number": "111",
+    "max_marks": 5,
+    "question_type": "Theory",
+    "model_answer": "\"TCP/IP, which stands for Transmission Control Protocol/Internet Protocol, is a suite of communication protocols used to interconnect network devices on the internet. The TCP/IP model consists of four layers: Application, Transport, Internet, and Network Access. The Application layer provides network services directly to user applications, such as email, file transfer, and web browsing. The Transport layer ensures reliable data delivery and error checking between devices. The Internet layer is responsible for addressing, packaging, and routing the data across networks. The Network Access layer handles the physical transmission of data over network hardware. Optionally, a diagram showing the four layers can help visualize the structure and flow of data.\"",
+    "key_points": [
+      {
+        "point": "Correct definition of TCP/IP  Names all 4 layers: Application, Transport, Internet, Network Access  Explains functions of layers  Diagram / Example (optional)",
+        "marks": 5.0
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "question_number": "1",
+    "max_marks": 5,
+    "question_type": "Theory",
+    "model_answer": "\"TCP/IP, which stands for Transmission Control Protocol/Internet Protocol, is a suite of communication protocols used to interconnect network devices on the internet. The TCP/IP model consists of four layers: Application, Transport, Internet, and Network Access. The Application layer provides network services directly to user applications, such as email, file transfer, and web browsing. The Transport layer ensures reliable data delivery and error checking between devices. The Internet layer is responsible for addressing, packaging, and routing the data across networks. The Network Access layer handles the physical transmission of data over network hardware. Optionally, a diagram showing the four layers can help visualize the structure and flow of data.\"",
+    "key_points": [
+      {
+        "point": "Correct definition of TCP/IP  Names all 4 layers: Application, Transport, Internet, Network Access  Explains functions of layers  Diagram / Example (optional)",
+        "marks": 5.0
+      }
+    ]
+  }
+]

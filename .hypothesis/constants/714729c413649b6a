@@ -1,0 +1,4 @@
+# file: V:\Extra Project\Project\app\services\ocr_service.py
+# hypothesis_version: 6.151.5
+
+[0.0, 0.3, 0.4, 0.5, 1.0, 2.0, 10.0, 75.0, 100.0, 127.5, 500.0, 100, 150, 180, 200, 255, 1024, '--oem 3 --psm 6', '-1', 'Tesseract', 'TrOCR', 'brightness', 'conf', 'confidence', 'contrast', 'engine_used', 'is_acceptable', 'processing_time', 'pt', 'quality_metrics', 'quality_score', 'sharpness', 'tesseract', 'text', 'trocr']

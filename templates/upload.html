@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+
+{% block title %}Upload Answer Sheets - AI Answer Evaluation System{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1>Upload Answer Sheets</h1>
+</div>
+
+<div class="upload-container">
+    <div class="form-container">
+        <h2>Upload New Answer Sheet</h2>
+        <form id="uploadForm" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="student-id">Student ID:</label>
+                <input type="text" id="student-id" name="student_id" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="rubric-select">Select Rubric:</label>
+                <select id="rubric-select" name="rubric_id" required>
+                    <option value="">-- Select a rubric --</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="file-upload">Answer Sheet File (PNG, JPG, PDF):</label>
+                <div class="file-upload-wrapper">
+                    <input type="file" id="file-upload" name="file" accept=".png,.jpg,.jpeg,.pdf" required>
+                    <div class="file-upload-info">
+                        <p>Drag and drop or click to select file</p>
+                        <p class="file-name" id="file-name"></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Upload and Process</button>
+            </div>
+        </form>
+    </div>
+    
+    <div class="processing-status" id="processing-status" style="display: none;">
+        <h3>Processing Status</h3>
+        <div class="status-item">
+            <span class="status-label">Upload:</span>
+            <span class="status-value" id="status-upload">Pending</span>
+        </div>
+        <div class="status-item">
+            <span class="status-label">OCR Processing:</span>
+            <span class="status-value" id="status-ocr">Pending</span>
+        </div>
+        <div class="status-item">
+            <span class="status-label">Answer Segmentation:</span>
+            <span class="status-value" id="status-segmentation">Pending</span>
+        </div>
+        <div class="status-item">
+            <span class="status-label">Evaluation:</span>
+            <span class="status-value" id="status-evaluation">Pending</span>
+        </div>
+        <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+        </div>
+    </div>
+</div>
+
+<div class="recent-uploads">
+    <h2>Recent Uploads</h2>
+    <div id="uploads-list" class="uploads-list">
+        <p class="loading">Loading recent uploads...</p>
+    </div>
+</div>
+
+<div id="message-container"></div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="/static/upload.js"></script>
+{% endblock %}

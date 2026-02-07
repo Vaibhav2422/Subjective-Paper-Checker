@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}Home - AI Answer Evaluation System{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h1>AI-Assisted Subjective Answer Paper Evaluation System</h1>
+    <p class="subtitle">Automate the evaluation of handwritten subjective answers using AI-powered semantic analysis</p>
+</div>
+
+<div class="features-grid">
+    <div class="feature-card">
+        <h3>📋 Rubric Management</h3>
+        <p>Create and manage evaluation rubrics with questions, key points, and marking criteria</p>
+        <a href="/rubrics" class="btn btn-primary">Manage Rubrics</a>
+    </div>
+    
+    <div class="feature-card">
+        <h3>📤 Upload Answer Sheets</h3>
+        <p>Upload scanned answer sheets for automatic OCR processing and evaluation</p>
+        <a href="/upload" class="btn btn-primary">Upload Sheets</a>
+    </div>
+    
+    <div class="feature-card">
+        <h3>📊 View Results</h3>
+        <p>Review evaluation results with detailed explanations and manual override options</p>
+        <a href="/results" class="btn btn-primary">View Results</a>
+    </div>
+</div>
+
+<div class="info-section">
+    <h2>How It Works</h2>
+    <ol class="steps-list">
+        <li><strong>Create Rubric:</strong> Define questions, key points, and marking criteria</li>
+        <li><strong>Upload Answer Sheet:</strong> Upload scanned handwritten answer sheets</li>
+        <li><strong>Automatic Processing:</strong> OCR extracts text and segments answers by question</li>
+        <li><strong>AI Evaluation:</strong> Semantic similarity analysis evaluates answers against rubric</li>
+        <li><strong>Review Results:</strong> View detailed results with explanations and make manual adjustments</li>
+    </ol>
+</div>
+{% endblock %}

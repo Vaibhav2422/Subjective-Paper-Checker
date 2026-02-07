@@ -1,0 +1,4 @@
+# file: V:\Extra Project\Project\AI-Subjective-Evaluation-System\backend\modules\AnswerSegmentation.py
+# hypothesis_version: 6.151.5
+
+['[.:\\-\\s]', '^\\d+[a-zA-Z]?$', '__main__', 'reasons', 'segment', 'unknown']

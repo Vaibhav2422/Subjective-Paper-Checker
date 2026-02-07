@@ -1,0 +1,4 @@
+# file: V:\Extra Project\Project\app\api\v1\endpoints\rubrics.py
+# hypothesis_version: 6.151.5
+
+[100, '/', '/{rubric_id}', 'Rubric not found']

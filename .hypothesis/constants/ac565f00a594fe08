@@ -1,0 +1,4 @@
+# file: V:\Extra Project\Project\app\services\upload_processor.py
+# hypothesis_version: 6.151.5
+
+[1024, '%Y%m%d_%H%M%S', '*.metadata.json', 'file_path', 'file_size', 'mime_type', 'original_filename', 'r', 'student_id', 'upload_time', 'w', 'wb']

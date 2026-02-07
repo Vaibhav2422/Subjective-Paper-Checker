@@ -1,0 +1,4 @@
+# file: V:\Extra Project\Project\app\services\workflow_orchestrator.py
+# hypothesis_version: 6.151.5
+
+[0.0, 'Step 3: Evaluation', 'answer_sheet_id', 'confidence', 'description', 'error', 'error_message', 'evaluation_id', 'evaluation_status', 'id', 'key_points', 'keywords', 'marks', 'max_marks', 'ocr_confidence', 'ocr_status', 'pending', 'question_number', 'segmentation_status', 'segments', 'status', 'student_id', 'success', 'text', 'total_marks', 'unknown']

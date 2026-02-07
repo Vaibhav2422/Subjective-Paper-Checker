@@ -1,0 +1,4 @@
+# file: V:\Extra Project\Project\AI-Subjective-Evaluation-System\backend\modules\AnswerSheetUpload.py
+# hypothesis_version: 6.151.5
+
+['%Y%m%d_%H%M%S', '.bmp', '.jpeg', '.jpg', '.pdf', '.png', '.tif', '.tiff', '__main__', 'data', 'file_path', 'file_size', 'file_type', 'image', 'original_filename', 'pdf', 'r', 'saved_filename', 'student_id', 'unsupported', 'upload_id', 'upload_metadata.json', 'upload_timestamp', 'uploads', 'w', 'wb']
